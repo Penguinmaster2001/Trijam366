@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://ch7mvlflpsukb"]
+
+[ext_resource type="Script" uid="uid://v6rg45tgvgdg" path="res://Scripts/Home/rock_home.gd" id="1_j1udo"]
+
+[node name="RockHome" type="Node2D" unique_id=743979920]
+script = ExtResource("1_j1udo")
